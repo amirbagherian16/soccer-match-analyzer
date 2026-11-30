@@ -1,5 +1,405 @@
 [
  {
+  "id": "401879221",
+  "slug": "eng.1",
+  "comp": "Premier League",
+  "date": "2026-12-01T20:00Z",
+  "homeId": "388",
+  "home": "Coventry City",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+  "awayId": "373",
+  "away": "Ipswich Town",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0868,
+   "probs": {
+    "h": 0.4368,
+    "d": 0.2441,
+    "a": 0.3191
+   },
+   "lambdaH": 1.766,
+   "lambdaA": 1.579,
+   "madeAt": "2026-11-30T01:39:41.280Z"
+  }
+ },
+ {
+  "id": "401936406",
+  "slug": "esp.copa_del_rey",
+  "comp": "Copa del Rey",
+  "date": "2026-12-01T20:00Z",
+  "homeId": "22430",
+  "home": "CD Extremadura",
+  "homeLogo": "",
+  "awayId": "244",
+  "away": "Real Betis",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0902,
+   "probs": {
+    "h": 0.441,
+    "d": 0.234,
+    "a": 0.325
+   },
+   "lambdaH": 1.711,
+   "lambdaA": 1.441,
+   "madeAt": "2026-11-30T01:39:42.868Z"
+  }
+ },
+ {
+  "id": "401936400",
+  "slug": "esp.copa_del_rey",
+  "comp": "Copa del Rey",
+  "date": "2026-12-01T20:00Z",
+  "homeId": "21290",
+  "home": "CE Europa",
+  "homeLogo": "",
+  "awayId": "101",
+  "away": "Rayo Vallecano",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0981,
+   "probs": {
+    "h": 0.538,
+    "d": 0.2295,
+    "a": 0.2325
+   },
+   "lambdaH": 1.822,
+   "lambdaA": 1.12,
+   "madeAt": "2026-11-30T01:39:43.225Z"
+  }
+ },
+ {
+  "id": "401936408",
+  "slug": "esp.copa_del_rey",
+  "comp": "Copa del Rey",
+  "date": "2026-12-01T20:00Z",
+  "homeId": "5419",
+  "home": "FC Cartagena",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/5419.png",
+  "awayId": "3751",
+  "away": "Elche",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0952,
+   "probs": {
+    "h": 0.4886,
+    "d": 0.2397,
+    "a": 0.2717
+   },
+   "lambdaH": 1.694,
+   "lambdaA": 1.204,
+   "madeAt": "2026-11-30T01:39:43.609Z"
+  }
+ },
+ {
+  "id": "401936397",
+  "slug": "esp.copa_del_rey",
+  "comp": "Copa del Rey",
+  "date": "2026-12-01T20:00Z",
+  "homeId": "17570",
+  "home": "Gimnástica Torrelavega",
+  "homeLogo": "",
+  "awayId": "96",
+  "away": "Alavés",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0917,
+   "probs": {
+    "h": 0.4481,
+    "d": 0.2395,
+    "a": 0.3124
+   },
+   "lambdaH": 1.659,
+   "lambdaA": 1.349,
+   "madeAt": "2026-11-30T01:39:43.893Z"
+  }
+ },
+ {
+  "id": "401936399",
+  "slug": "esp.copa_del_rey",
+  "comp": "Copa del Rey",
+  "date": "2026-12-01T20:00Z",
+  "homeId": "100",
+  "home": "Numancia",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/100.png",
+  "awayId": "93",
+  "away": "Athletic Club",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0845,
+   "probs": {
+    "h": 0.3874,
+    "d": 0.2373,
+    "a": 0.3753
+   },
+   "lambdaH": 1.578,
+   "lambdaA": 1.55,
+   "madeAt": "2026-11-30T01:39:44.096Z"
+  }
+ },
+ {
+  "id": "401912257",
+  "slug": "ita.coppa_italia",
+  "comp": "Coppa Italia",
+  "date": "2026-12-01T20:00Z",
+  "homeId": "110",
+  "home": "Internazionale",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+  "awayId": "3263",
+  "away": "Genoa",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0981,
+   "probs": {
+    "h": 0.5677,
+    "d": 0.2137,
+    "a": 0.2186
+   },
+   "lambdaH": 2.021,
+   "lambdaA": 1.181,
+   "madeAt": "2026-11-30T01:39:45.232Z"
+  }
+ },
+ {
+  "id": "401932935",
+  "slug": "ger.dfb_pokal",
+  "comp": "DFB-Pokal",
+  "date": "2026-12-01T19:45Z",
+  "homeId": "132",
+  "home": "Bayern Munich",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+  "awayId": "129",
+  "away": "Hertha Berlin",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/129.png",
+  "ai": {
+   "h": 0,
+   "a": 1,
+   "p": 0.0976,
+   "probs": {
+    "h": 0.2795,
+    "d": 0.2455,
+    "a": 0.475
+   },
+   "lambdaH": 1.188,
+   "lambdaA": 1.623,
+   "madeAt": "2026-11-30T01:39:44.787Z"
+  }
+ },
+ {
+  "id": "401932915",
+  "slug": "ger.dfb_pokal",
+  "comp": "DFB-Pokal",
+  "date": "2026-12-01T19:45Z",
+  "homeId": "268",
+  "home": "Borussia Mönchengladbach",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+  "awayId": "3812",
+  "away": "SV Darmstadt 98",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3812.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0907,
+   "probs": {
+    "h": 0.4521,
+    "d": 0.2306,
+    "a": 0.3173
+   },
+   "lambdaH": 1.766,
+   "lambdaA": 1.449,
+   "madeAt": "2026-11-30T01:39:44.963Z"
+  }
+ },
+ {
+  "id": "401936424",
+  "slug": "esp.copa_del_rey",
+  "comp": "Copa del Rey",
+  "date": "2026-12-01T19:00Z",
+  "homeId": "2737",
+  "home": "Albacete",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2737.png",
+  "awayId": "98",
+  "away": "Las Palmas",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/98.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0886,
+   "probs": {
+    "h": 0.4159,
+    "d": 0.2477,
+    "a": 0.3365
+   },
+   "lambdaH": 1.528,
+   "lambdaA": 1.351,
+   "madeAt": "2026-11-30T01:39:42.492Z"
+  }
+ },
+ {
+  "id": "401936422",
+  "slug": "esp.copa_del_rey",
+  "comp": "Copa del Rey",
+  "date": "2026-12-01T19:00Z",
+  "homeId": "5463",
+  "home": "Ponferradina",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/5463.png",
+  "awayId": "20179",
+  "away": "FC Andorra",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20179.png",
+  "ai": {
+   "h": 1,
+   "a": 0,
+   "p": 0.0966,
+   "probs": {
+    "h": 0.508,
+    "d": 0.2374,
+    "a": 0.2547
+   },
+   "lambdaH": 1.729,
+   "lambdaA": 1.155,
+   "madeAt": "2026-11-30T01:39:42.753Z"
+  }
+ },
+ {
+  "id": "401936417",
+  "slug": "esp.copa_del_rey",
+  "comp": "Copa del Rey",
+  "date": "2026-12-01T18:30Z",
+  "homeId": "5413",
+  "home": "Huesca",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/5413.png",
+  "awayId": "9812",
+  "away": "Girona",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9812.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0913,
+   "probs": {
+    "h": 0.4488,
+    "d": 0.2354,
+    "a": 0.3158
+   },
+   "lambdaH": 1.706,
+   "lambdaA": 1.397,
+   "madeAt": "2026-11-30T01:39:42.277Z"
+  }
+ },
+ {
+  "id": "401936411",
+  "slug": "esp.copa_del_rey",
+  "comp": "Copa del Rey",
+  "date": "2026-12-01T18:00Z",
+  "homeId": "9449",
+  "home": "Antequera CF",
+  "homeLogo": "",
+  "awayId": "1538",
+  "away": "Levante",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+  "ai": {
+   "h": 1,
+   "a": 0,
+   "p": 0.1012,
+   "probs": {
+    "h": 0.5168,
+    "d": 0.2381,
+    "a": 0.2452
+   },
+   "lambdaH": 1.723,
+   "lambdaA": 1.112,
+   "madeAt": "2026-11-30T01:39:41.956Z"
+  }
+ },
+ {
+  "id": "401936401",
+  "slug": "esp.copa_del_rey",
+  "comp": "Copa del Rey",
+  "date": "2026-12-01T18:00Z",
+  "homeId": "131470",
+  "home": "Reus FC Reddis",
+  "homeLogo": "",
+  "awayId": "87",
+  "away": "Racing Santander",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0945,
+   "probs": {
+    "h": 0.4901,
+    "d": 0.2294,
+    "a": 0.2805
+   },
+   "lambdaH": 1.816,
+   "lambdaA": 1.325,
+   "madeAt": "2026-11-30T01:39:42.106Z"
+  }
+ },
+ {
+  "id": "401932919",
+  "slug": "ger.dfb_pokal",
+  "comp": "DFB-Pokal",
+  "date": "2026-12-01T17:00Z",
+  "homeId": "7884",
+  "home": "Holstein Kiel",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7884.png",
+  "awayId": "122",
+  "away": "FC Cologne",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+  "ai": {
+   "h": 1,
+   "a": 0,
+   "p": 0.0923,
+   "probs": {
+    "h": 0.3716,
+    "d": 0.2595,
+    "a": 0.3689
+   },
+   "lambdaH": 1.341,
+   "lambdaA": 1.335,
+   "madeAt": "2026-11-30T01:39:44.307Z"
+  }
+ },
+ {
+  "id": "401932937",
+  "slug": "ger.dfb_pokal",
+  "comp": "DFB-Pokal",
+  "date": "2026-12-01T17:00Z",
+  "homeId": "134",
+  "home": "VfB Stuttgart",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+  "awayId": "7017",
+  "away": "Dynamo Dresden",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7017.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0899,
+   "probs": {
+    "h": 0.4282,
+    "d": 0.2467,
+    "a": 0.3251
+   },
+   "lambdaH": 1.557,
+   "lambdaA": 1.327,
+   "madeAt": "2026-11-30T01:39:44.439Z"
+  }
+ },
+ {
   "id": "401885386",
   "slug": "por.1",
   "comp": "Primeira Liga",
@@ -197,6 +597,11 @@
    "lambdaH": 1.586,
    "lambdaA": 1.375,
    "madeAt": "2026-11-28T01:32:31.561Z"
+  },
+  "result": {
+   "h": 2,
+   "a": 0,
+   "at": "2026-11-30T01:39:40.007Z"
   }
  },
  {
@@ -222,6 +627,11 @@
    "lambdaH": 1.801,
    "lambdaA": 1.362,
    "madeAt": "2026-11-28T01:32:25.398Z"
+  },
+  "result": {
+   "h": 2,
+   "a": 4,
+   "at": "2026-11-30T01:39:40.176Z"
   }
  },
  {
@@ -247,6 +657,11 @@
    "lambdaH": 1.876,
    "lambdaA": 1.351,
    "madeAt": "2026-11-28T01:32:26.497Z"
+  },
+  "result": {
+   "h": 3,
+   "a": 0,
+   "at": "2026-11-30T01:39:40.301Z"
   }
  },
  {
@@ -272,6 +687,11 @@
    "lambdaH": 1.355,
    "lambdaA": 1.303,
    "madeAt": "2026-11-28T01:32:29.916Z"
+  },
+  "result": {
+   "h": 1,
+   "a": 3,
+   "at": "2026-11-30T01:39:40.386Z"
   }
  },
  {
@@ -297,6 +717,11 @@
    "lambdaH": 1.442,
    "lambdaA": 1.932,
    "madeAt": "2026-11-28T01:32:31.087Z"
+  },
+  "result": {
+   "h": 0,
+   "a": 1,
+   "at": "2026-11-30T01:39:40.476Z"
   }
  },
  {
@@ -322,6 +747,11 @@
    "lambdaH": 1.557,
    "lambdaA": 1.52,
    "madeAt": "2026-11-28T01:32:28.316Z"
+  },
+  "result": {
+   "h": 1,
+   "a": 2,
+   "at": "2026-11-30T01:39:40.568Z"
   }
  },
  {
@@ -347,6 +777,11 @@
    "lambdaH": 1.669,
    "lambdaA": 0.829,
    "madeAt": "2026-11-28T01:32:31.560Z"
+  },
+  "result": {
+   "h": 4,
+   "a": 1,
+   "at": "2026-11-30T01:39:40.708Z"
   }
  },
  {
@@ -372,6 +807,11 @@
    "lambdaH": 1.586,
    "lambdaA": 1.303,
    "madeAt": "2026-11-28T01:32:25.398Z"
+  },
+  "result": {
+   "h": 1,
+   "a": 2,
+   "at": "2026-11-30T01:39:40.771Z"
   }
  },
  {
@@ -397,6 +837,11 @@
    "lambdaH": 2.243,
    "lambdaA": 1.39,
    "madeAt": "2026-11-28T01:32:26.496Z"
+  },
+  "result": {
+   "h": 4,
+   "a": 0,
+   "at": "2026-11-30T01:39:40.864Z"
   }
  },
  {
