@@ -1,5 +1,155 @@
 [
  {
+  "id": "401885384",
+  "slug": "por.1",
+  "comp": "Primeira Liga",
+  "date": "2026-12-07T20:15Z",
+  "homeId": "21613",
+  "home": "Alverca",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png",
+  "awayId": "3696",
+  "away": "Moreirense",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3696.png",
+  "ai": {
+   "h": 1,
+   "a": 0,
+   "p": 0.1063,
+   "probs": {
+    "h": 0.4969,
+    "d": 0.2415,
+    "a": 0.2616
+   },
+   "lambdaH": 1.546,
+   "lambdaA": 1.131,
+   "madeAt": "2026-12-06T01:30:27.601Z"
+  }
+ },
+ {
+  "id": "401882778",
+  "slug": "esp.1",
+  "comp": "La Liga",
+  "date": "2026-12-07T20:00Z",
+  "homeId": "243",
+  "home": "Sevilla",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+  "awayId": "99",
+  "away": "Málaga",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0977,
+   "probs": {
+    "h": 0.6109,
+    "d": 0.1949,
+    "a": 0.1942
+   },
+   "lambdaH": 1.963,
+   "lambdaA": 1.206,
+   "madeAt": "2026-12-06T01:30:26.140Z"
+  }
+ },
+ {
+  "id": "401875107",
+  "slug": "ita.1",
+  "comp": "Serie A",
+  "date": "2026-12-07T19:45Z",
+  "homeId": "109",
+  "home": "Fiorentina",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+  "awayId": "2925",
+  "away": "Cagliari",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0917,
+   "probs": {
+    "h": 0.4213,
+    "d": 0.2637,
+    "a": 0.315
+   },
+   "lambdaH": 1.586,
+   "lambdaA": 1.278,
+   "madeAt": "2026-12-06T01:30:26.907Z"
+  }
+ },
+ {
+  "id": "401933801",
+  "slug": "eng.fa",
+  "comp": "FA Cup",
+  "date": "2026-12-07T19:30Z",
+  "homeId": "2588",
+  "home": "Guiseley",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2588.png",
+  "awayId": "340",
+  "away": "Notts County",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/340.png",
+  "ai": {
+   "h": 1,
+   "a": 0,
+   "p": 0.1132,
+   "probs": {
+    "h": 0.5027,
+    "d": 0.2493,
+    "a": 0.248
+   },
+   "lambdaH": 1.603,
+   "lambdaA": 1.047,
+   "madeAt": "2026-12-06T01:30:28.517Z"
+  }
+ },
+ {
+  "id": "401875011",
+  "slug": "ita.1",
+  "comp": "Serie A",
+  "date": "2026-12-07T17:30Z",
+  "homeId": "17530",
+  "home": "Venezia",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+  "awayId": "3997",
+  "away": "Sassuolo",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0902,
+   "probs": {
+    "h": 0.4402,
+    "d": 0.2502,
+    "a": 0.3096
+   },
+   "lambdaH": 1.644,
+   "lambdaA": 1.399,
+   "madeAt": "2026-12-06T01:30:26.906Z"
+  }
+ },
+ {
+  "id": "401888235",
+  "slug": "tur.1",
+  "comp": "Super Lig",
+  "date": "2026-12-07T17:00Z",
+  "homeId": "6870",
+  "home": "Kasimpasa",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png",
+  "awayId": "789",
+  "away": "Goztepe",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0927,
+   "probs": {
+    "h": 0.4796,
+    "d": 0.2393,
+    "a": 0.2811
+   },
+   "lambdaH": 1.676,
+   "lambdaA": 1.32,
+   "madeAt": "2026-12-06T01:30:28.247Z"
+  }
+ },
+ {
   "id": "401885380",
   "slug": "por.1",
   "comp": "Primeira Liga",
@@ -822,6 +972,11 @@
    "lambdaH": 1.269,
    "lambdaA": 1.043,
    "madeAt": "2026-12-04T02:37:23.396Z"
+  },
+  "result": {
+   "h": 3,
+   "a": 2,
+   "at": "2026-12-06T01:30:23.097Z"
   }
  },
  {
@@ -847,6 +1002,11 @@
    "lambdaH": 1.963,
    "lambdaA": 1.569,
    "madeAt": "2026-12-04T02:37:21.156Z"
+  },
+  "result": {
+   "h": 1,
+   "a": 1,
+   "at": "2026-12-06T01:30:23.150Z"
   }
  },
  {
@@ -872,6 +1032,11 @@
    "lambdaH": 2.368,
    "lambdaA": 1.23,
    "madeAt": "2026-12-04T02:37:21.561Z"
+  },
+  "result": {
+   "h": 4,
+   "a": 1,
+   "at": "2026-12-06T01:30:23.203Z"
   }
  },
  {
@@ -897,6 +1062,11 @@
    "lambdaH": 1.789,
    "lambdaA": 1.23,
    "madeAt": "2026-12-04T02:37:23.140Z"
+  },
+  "result": {
+   "h": 0,
+   "a": 0,
+   "at": "2026-12-06T01:30:23.306Z"
   }
  },
  {
@@ -922,6 +1092,11 @@
    "lambdaH": 1.499,
    "lambdaA": 0.915,
    "madeAt": "2026-12-04T02:37:24.875Z"
+  },
+  "result": {
+   "h": 3,
+   "a": 3,
+   "at": "2026-12-06T01:30:23.466Z"
   }
  },
  {
@@ -947,6 +1122,11 @@
    "lambdaH": 1.844,
    "lambdaA": 1.134,
    "madeAt": "2026-12-04T02:37:22.123Z"
+  },
+  "result": {
+   "h": 0,
+   "a": 1,
+   "at": "2026-12-06T01:30:23.501Z"
   }
  },
  {
@@ -972,6 +1152,11 @@
    "lambdaH": 2.057,
    "lambdaA": 0.99,
    "madeAt": "2026-12-04T02:37:22.710Z"
+  },
+  "result": {
+   "h": 2,
+   "a": 1,
+   "at": "2026-12-06T01:30:23.569Z"
   }
  },
  {
@@ -997,6 +1182,11 @@
    "lambdaH": 1.941,
    "lambdaA": 1.401,
    "madeAt": "2026-12-04T02:37:22.711Z"
+  },
+  "result": {
+   "h": 0,
+   "a": 1,
+   "at": "2026-12-06T01:30:23.613Z"
   }
  },
  {
@@ -1022,6 +1212,11 @@
    "lambdaH": 1.849,
    "lambdaA": 1.115,
    "madeAt": "2026-12-04T02:37:22.711Z"
+  },
+  "result": {
+   "h": 0,
+   "a": 0,
+   "at": "2026-12-06T01:30:23.666Z"
   }
  },
  {
@@ -1047,6 +1242,11 @@
    "lambdaH": 1.471,
    "lambdaA": 1.288,
    "madeAt": "2026-12-04T02:37:22.712Z"
+  },
+  "result": {
+   "h": 0,
+   "a": 2,
+   "at": "2026-12-06T01:30:23.894Z"
   }
  },
  {
@@ -1072,6 +1272,11 @@
    "lambdaH": 1.702,
    "lambdaA": 1.666,
    "madeAt": "2026-12-04T02:37:23.140Z"
+  },
+  "result": {
+   "h": 1,
+   "a": 2,
+   "at": "2026-12-06T01:30:24.011Z"
   }
  },
  {
@@ -1097,6 +1302,11 @@
    "lambdaH": 1.354,
    "lambdaA": 1.325,
    "madeAt": "2026-12-04T02:37:23.396Z"
+  },
+  "result": {
+   "h": 2,
+   "a": 2,
+   "at": "2026-12-06T01:30:24.081Z"
   }
  },
  {
@@ -1122,6 +1332,11 @@
    "lambdaH": 1.905,
    "lambdaA": 1.738,
    "madeAt": "2026-12-04T02:37:23.140Z"
+  },
+  "result": {
+   "h": 0,
+   "a": 3,
+   "at": "2026-12-06T01:30:24.176Z"
   }
  },
  {
@@ -1147,6 +1362,11 @@
    "lambdaH": 0.979,
    "lambdaA": 1.434,
    "madeAt": "2026-12-04T02:37:21.154Z"
+  },
+  "result": {
+   "h": 0,
+   "a": 0,
+   "at": "2026-12-06T01:30:24.394Z"
   }
  },
  {
@@ -1172,6 +1392,11 @@
    "lambdaH": 1.963,
    "lambdaA": 1.472,
    "madeAt": "2026-12-04T02:37:21.560Z"
+  },
+  "result": {
+   "h": 3,
+   "a": 1,
+   "at": "2026-12-06T01:30:24.475Z"
   }
  },
  {
@@ -1197,6 +1422,11 @@
    "lambdaH": 2.15,
    "lambdaA": 1.708,
    "madeAt": "2026-12-04T02:37:22.351Z"
+  },
+  "result": {
+   "h": 2,
+   "a": 1,
+   "at": "2026-12-06T01:30:24.620Z"
   }
  },
  {
@@ -1222,6 +1452,11 @@
    "lambdaH": 1.834,
    "lambdaA": 1.455,
    "madeAt": "2026-12-04T02:37:24.810Z"
+  },
+  "result": {
+   "h": 0,
+   "a": 5,
+   "at": "2026-12-06T01:30:24.734Z"
   }
  },
  {
@@ -1247,6 +1482,11 @@
    "lambdaH": 1.789,
    "lambdaA": 1.714,
    "madeAt": "2026-12-04T02:37:22.122Z"
+  },
+  "result": {
+   "h": 4,
+   "a": 4,
+   "at": "2026-12-06T01:30:24.800Z"
   }
  },
  {
