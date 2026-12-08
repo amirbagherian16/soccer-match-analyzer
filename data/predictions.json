@@ -1,5 +1,280 @@
 [
  {
+  "id": "401936213",
+  "slug": "fifa.friendly",
+  "comp": "International Friendly",
+  "date": "2026-12-09T23:00Z",
+  "homeId": "211",
+  "home": "Peru",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/countries/500/per.png",
+  "awayId": "2659",
+  "away": "Panama",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/countries/500/pan.png",
+  "ai": {
+   "h": 0,
+   "a": 1,
+   "p": 0.1621,
+   "probs": {
+    "h": 0.2254,
+    "d": 0.288,
+    "a": 0.4866
+   },
+   "lambdaH": 0.783,
+   "lambdaA": 1.296,
+   "madeAt": "2026-12-08T01:36:22.390Z"
+  }
+ },
+ {
+  "id": "401915367",
+  "slug": "uefa.champions",
+  "comp": "Champions League",
+  "date": "2026-12-09T20:00Z",
+  "homeId": "359",
+  "home": "Arsenal",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+  "awayId": "86",
+  "away": "Real Madrid",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+  "ai": {
+   "h": 1,
+   "a": 2,
+   "p": 0.0885,
+   "probs": {
+    "h": 0.3421,
+    "d": 0.2393,
+    "a": 0.4186
+   },
+   "lambdaH": 1.442,
+   "lambdaA": 1.617,
+   "madeAt": "2026-12-08T01:36:20.620Z"
+  }
+ },
+ {
+  "id": "401915368",
+  "slug": "uefa.champions",
+  "comp": "Champions League",
+  "date": "2026-12-09T20:00Z",
+  "homeId": "124",
+  "home": "Borussia Dortmund",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+  "awayId": "110",
+  "away": "Internazionale",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+  "ai": {
+   "h": 1,
+   "a": 2,
+   "p": 0.0872,
+   "probs": {
+    "h": 0.3535,
+    "d": 0.2396,
+    "a": 0.4069
+   },
+   "lambdaH": 1.471,
+   "lambdaA": 1.593,
+   "madeAt": "2026-12-08T01:36:20.699Z"
+  }
+ },
+ {
+  "id": "401915281",
+  "slug": "uefa.champions",
+  "comp": "Champions League",
+  "date": "2026-12-09T20:00Z",
+  "homeId": "4411",
+  "home": "LASK Linz",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
+  "awayId": "436",
+  "away": "Fenerbahce",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
+  "ai": {
+   "h": 1,
+   "a": 2,
+   "p": 0.0821,
+   "probs": {
+    "h": 0.3846,
+    "d": 0.2258,
+    "a": 0.3896
+   },
+   "lambdaH": 1.702,
+   "lambdaA": 1.714,
+   "madeAt": "2026-12-08T01:36:20.768Z"
+  }
+ },
+ {
+  "id": "401915370",
+  "slug": "uefa.champions",
+  "comp": "Champions League",
+  "date": "2026-12-09T20:00Z",
+  "homeId": "175",
+  "home": "Lens",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+  "awayId": "2980",
+  "away": "Bodo/Glimt",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
+  "ai": {
+   "h": 1,
+   "a": 2,
+   "p": 0.0893,
+   "probs": {
+    "h": 0.3195,
+    "d": 0.2238,
+    "a": 0.4567
+   },
+   "lambdaH": 1.528,
+   "lambdaA": 1.859,
+   "madeAt": "2026-12-08T01:36:20.866Z"
+  }
+ },
+ {
+  "id": "401915369",
+  "slug": "uefa.champions",
+  "comp": "Champions League",
+  "date": "2026-12-09T20:00Z",
+  "homeId": "364",
+  "home": "Liverpool",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+  "awayId": "437",
+  "away": "FC Porto",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0875,
+   "probs": {
+    "h": 0.4138,
+    "d": 0.2361,
+    "a": 0.3501
+   },
+   "lambdaH": 1.644,
+   "lambdaA": 1.496,
+   "madeAt": "2026-12-08T01:36:20.936Z"
+  }
+ },
+ {
+  "id": "401915366",
+  "slug": "uefa.champions",
+  "comp": "Champions League",
+  "date": "2026-12-09T20:00Z",
+  "homeId": "148",
+  "home": "PSV Eindhoven",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+  "awayId": "1068",
+  "away": "Atlético Madrid",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0909,
+   "probs": {
+    "h": 0.4656,
+    "d": 0.2255,
+    "a": 0.3089
+   },
+   "lambdaH": 1.847,
+   "lambdaA": 1.472,
+   "madeAt": "2026-12-08T01:36:21.034Z"
+  }
+ },
+ {
+  "id": "401915365",
+  "slug": "uefa.champions",
+  "comp": "Champions League",
+  "date": "2026-12-09T20:00Z",
+  "homeId": "134",
+  "home": "VfB Stuttgart",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+  "awayId": "166",
+  "away": "Lille",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+  "ai": {
+   "h": 1,
+   "a": 0,
+   "p": 0.1062,
+   "probs": {
+    "h": 0.4435,
+    "d": 0.2585,
+    "a": 0.298
+   },
+   "lambdaH": 1.471,
+   "lambdaA": 1.157,
+   "madeAt": "2026-12-08T01:36:21.125Z"
+  }
+ },
+ {
+  "id": "401882849",
+  "slug": "esp.1",
+  "comp": "La Liga",
+  "date": "2026-12-09T19:00Z",
+  "homeId": "101",
+  "home": "Rayo Vallecano",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+  "awayId": "93",
+  "away": "Athletic Club",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0794,
+   "probs": {
+    "h": 0.3783,
+    "d": 0.259,
+    "a": 0.3627
+   },
+   "lambdaH": 1.413,
+   "lambdaA": 1.569,
+   "madeAt": "2026-12-08T01:36:20.059Z"
+  }
+ },
+ {
+  "id": "401915283",
+  "slug": "uefa.champions",
+  "comp": "Champions League",
+  "date": "2026-12-09T17:45Z",
+  "homeId": "244",
+  "home": "Real Betis",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+  "awayId": "2572",
+  "away": "Como",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0866,
+   "probs": {
+    "h": 0.4108,
+    "d": 0.233,
+    "a": 0.3561
+   },
+   "lambdaH": 1.673,
+   "lambdaA": 1.545,
+   "madeAt": "2026-12-08T01:36:20.447Z"
+  }
+ },
+ {
+  "id": "401915282",
+  "slug": "uefa.champions",
+  "comp": "Champions League",
+  "date": "2026-12-09T17:45Z",
+  "homeId": "521",
+  "home": "Slovan Bratislava",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
+  "awayId": "493",
+  "away": "Shakhtar Donetsk",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
+  "ai": {
+   "h": 0,
+   "a": 1,
+   "p": 0.1016,
+   "probs": {
+    "h": 0.3411,
+    "d": 0.2641,
+    "a": 0.3948
+   },
+   "lambdaH": 1.237,
+   "lambdaA": 1.351,
+   "madeAt": "2026-12-08T01:36:20.556Z"
+  }
+ },
+ {
   "id": "401915289",
   "slug": "uefa.champions",
   "comp": "Champions League",
@@ -247,6 +522,11 @@
    "lambdaH": 1.546,
    "lambdaA": 1.131,
    "madeAt": "2026-12-06T01:30:27.601Z"
+  },
+  "result": {
+   "h": 4,
+   "a": 2,
+   "at": "2026-12-08T01:36:18.811Z"
   }
  },
  {
@@ -272,6 +552,11 @@
    "lambdaH": 1.963,
    "lambdaA": 1.206,
    "madeAt": "2026-12-06T01:30:26.140Z"
+  },
+  "result": {
+   "h": 6,
+   "a": 1,
+   "at": "2026-12-08T01:36:18.899Z"
   }
  },
  {
@@ -297,6 +582,11 @@
    "lambdaH": 1.586,
    "lambdaA": 1.278,
    "madeAt": "2026-12-06T01:30:26.907Z"
+  },
+  "result": {
+   "h": 3,
+   "a": 1,
+   "at": "2026-12-08T01:36:18.984Z"
   }
  },
  {
@@ -322,6 +612,11 @@
    "lambdaH": 1.603,
    "lambdaA": 1.047,
    "madeAt": "2026-12-06T01:30:28.517Z"
+  },
+  "result": {
+   "h": 2,
+   "a": 4,
+   "at": "2026-12-08T01:36:19.068Z"
   }
  },
  {
@@ -347,6 +642,11 @@
    "lambdaH": 1.644,
    "lambdaA": 1.399,
    "madeAt": "2026-12-06T01:30:26.906Z"
+  },
+  "result": {
+   "h": 2,
+   "a": 1,
+   "at": "2026-12-08T01:36:19.147Z"
   }
  },
  {
