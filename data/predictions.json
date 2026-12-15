@@ -1,5 +1,255 @@
 [
  {
+  "id": "401932187",
+  "slug": "eng.league_cup",
+  "comp": "EFL Cup",
+  "date": "2026-12-16T20:00Z",
+  "homeId": "364",
+  "home": "Liverpool",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+  "awayId": "349",
+  "away": "AFC Bournemouth",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.087,
+   "probs": {
+    "h": 0.4049,
+    "d": 0.2399,
+    "a": 0.3551
+   },
+   "lambdaH": 1.586,
+   "lambdaA": 1.472,
+   "madeAt": "2026-12-15T13:59:44.139Z"
+  }
+ },
+ {
+  "id": "401938081",
+  "slug": "esp.copa_del_rey",
+  "comp": "Copa del Rey",
+  "date": "2026-12-16T20:00Z",
+  "homeId": "22080",
+  "home": "Arosa",
+  "homeLogo": "",
+  "awayId": "1068",
+  "away": "Atlético Madrid",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+  "ai": {
+   "h": 1,
+   "a": 0,
+   "p": 0.1018,
+   "probs": {
+    "h": 0.4358,
+    "d": 0.2567,
+    "a": 0.3076
+   },
+   "lambdaH": 1.476,
+   "lambdaA": 1.198,
+   "madeAt": "2026-12-15T13:59:44.905Z"
+  }
+ },
+ {
+  "id": "401938084",
+  "slug": "esp.copa_del_rey",
+  "comp": "Copa del Rey",
+  "date": "2026-12-16T20:00Z",
+  "homeId": "4515",
+  "home": "Mirandés",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4515.png",
+  "awayId": "90",
+  "away": "Deportivo",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0877,
+   "probs": {
+    "h": 0.4858,
+    "d": 0.2127,
+    "a": 0.3016
+   },
+   "lambdaH": 2.05,
+   "lambdaA": 1.59,
+   "madeAt": "2026-12-15T13:59:44.970Z"
+  }
+ },
+ {
+  "id": "401938067",
+  "slug": "esp.copa_del_rey",
+  "comp": "Copa del Rey",
+  "date": "2026-12-16T20:00Z",
+  "homeId": "9028",
+  "home": "Rayo Majadahonda",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9028.png",
+  "awayId": "97",
+  "away": "Osasuna",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+  "ai": {
+   "h": 1,
+   "a": 0,
+   "p": 0.1001,
+   "probs": {
+    "h": 0.4882,
+    "d": 0.2443,
+    "a": 0.2675
+   },
+   "lambdaH": 1.645,
+   "lambdaA": 1.154,
+   "madeAt": "2026-12-15T13:59:45.168Z"
+  }
+ },
+ {
+  "id": "401938069",
+  "slug": "esp.copa_del_rey",
+  "comp": "Copa del Rey",
+  "date": "2026-12-16T20:00Z",
+  "homeId": "5424",
+  "home": "Sant Andreu",
+  "homeLogo": "",
+  "awayId": "94",
+  "away": "Valencia",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0942,
+   "probs": {
+    "h": 0.4742,
+    "d": 0.242,
+    "a": 0.2838
+   },
+   "lambdaH": 1.66,
+   "lambdaA": 1.231,
+   "madeAt": "2026-12-15T13:59:45.253Z"
+  }
+ },
+ {
+  "id": "401912251",
+  "slug": "ita.coppa_italia",
+  "comp": "Coppa Italia",
+  "date": "2026-12-16T20:00Z",
+  "homeId": "114",
+  "home": "Napoli",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+  "awayId": "109",
+  "away": "Fiorentina",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0926,
+   "probs": {
+    "h": 0.4663,
+    "d": 0.2324,
+    "a": 0.3013
+   },
+   "lambdaH": 1.76,
+   "lambdaA": 1.375,
+   "madeAt": "2026-12-15T13:59:45.378Z"
+  }
+ },
+ {
+  "id": "401932163",
+  "slug": "eng.league_cup",
+  "comp": "EFL Cup",
+  "date": "2026-12-16T19:30Z",
+  "homeId": "384",
+  "home": "Crystal Palace",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+  "awayId": "366",
+  "away": "Sunderland",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0881,
+   "probs": {
+    "h": 0.4108,
+    "d": 0.2468,
+    "a": 0.3424
+   },
+   "lambdaH": 1.528,
+   "lambdaA": 1.375,
+   "madeAt": "2026-12-15T13:59:44.075Z"
+  }
+ },
+ {
+  "id": "401938088",
+  "slug": "esp.copa_del_rey",
+  "comp": "Copa del Rey",
+  "date": "2026-12-16T18:00Z",
+  "homeId": "4438",
+  "home": "Castellón",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4438.png",
+  "awayId": "2737",
+  "away": "Albacete",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2737.png",
+  "ai": {
+   "h": 1,
+   "a": 0,
+   "p": 0.1135,
+   "probs": {
+    "h": 0.6058,
+    "d": 0.2186,
+    "a": 0.1756
+   },
+   "lambdaH": 1.905,
+   "lambdaA": 0.915,
+   "madeAt": "2026-12-15T13:59:44.265Z"
+  }
+ },
+ {
+  "id": "401938085",
+  "slug": "esp.copa_del_rey",
+  "comp": "Copa del Rey",
+  "date": "2026-12-16T18:00Z",
+  "homeId": "9812",
+  "home": "Girona",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/9812.png",
+  "awayId": "96",
+  "away": "Alavés",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0954,
+   "probs": {
+    "h": 0.4915,
+    "d": 0.2365,
+    "a": 0.272
+   },
+   "lambdaH": 1.731,
+   "lambdaA": 1.23,
+   "madeAt": "2026-12-15T13:59:44.338Z"
+  }
+ },
+ {
+  "id": "401938082",
+  "slug": "esp.copa_del_rey",
+  "comp": "Copa del Rey",
+  "date": "2026-12-16T18:00Z",
+  "homeId": "131470",
+  "home": "Reus FC Reddis",
+  "homeLogo": "",
+  "awayId": "89",
+  "away": "Real Sociedad",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0911,
+   "probs": {
+    "h": 0.4598,
+    "d": 0.2287,
+    "a": 0.3115
+   },
+   "lambdaH": 1.8,
+   "lambdaA": 1.449,
+   "madeAt": "2026-12-15T13:59:44.837Z"
+  }
+ },
+ {
   "id": "401932185",
   "slug": "eng.league_cup",
   "comp": "EFL Cup",
@@ -197,6 +447,11 @@
    "lambdaH": 1.905,
    "lambdaA": 1.109,
    "madeAt": "2026-12-13T04:32:51.179Z"
+  },
+  "result": {
+   "h": 3,
+   "a": 2,
+   "at": "2026-12-15T13:59:43.393Z"
   }
  },
  {
@@ -222,6 +477,11 @@
    "lambdaH": 1.239,
    "lambdaA": 1.181,
    "madeAt": "2026-12-13T04:32:44.793Z"
+  },
+  "result": {
+   "h": 2,
+   "a": 0,
+   "at": "2026-12-15T13:59:43.480Z"
   }
  },
  {
@@ -247,6 +507,11 @@
    "lambdaH": 1.384,
    "lambdaA": 1.133,
    "madeAt": "2026-12-13T04:32:48.600Z"
+  },
+  "result": {
+   "h": 1,
+   "a": 1,
+   "at": "2026-12-15T13:59:43.546Z"
   }
  },
  {
@@ -272,6 +537,11 @@
    "lambdaH": 2.078,
    "lambdaA": 1.254,
    "madeAt": "2026-12-13T04:32:50.795Z"
+  },
+  "result": {
+   "h": 1,
+   "a": 2,
+   "at": "2026-12-15T13:59:43.610Z"
   }
  },
  {
@@ -297,6 +567,11 @@
    "lambdaH": 1.876,
    "lambdaA": 1.351,
    "madeAt": "2026-12-13T04:32:50.794Z"
+  },
+  "result": {
+   "h": 3,
+   "a": 0,
+   "at": "2026-12-15T13:59:43.679Z"
   }
  },
  {
@@ -322,6 +597,11 @@
    "lambdaH": 1.38,
    "lambdaA": 1.729,
    "madeAt": "2026-12-13T04:32:52.324Z"
+  },
+  "result": {
+   "h": 1,
+   "a": 3,
+   "at": "2026-12-15T13:59:43.742Z"
   }
  },
  {
