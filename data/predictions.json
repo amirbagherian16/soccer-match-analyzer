@@ -1,5 +1,130 @@
 [
  {
+  "id": "401885362",
+  "slug": "por.1",
+  "comp": "Primeira Liga",
+  "date": "2026-12-21T20:45Z",
+  "homeId": "12698",
+  "home": "FC Famalicao",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png",
+  "awayId": "437",
+  "away": "FC Porto",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
+  "ai": {
+   "h": 1,
+   "a": 2,
+   "p": 0.0903,
+   "probs": {
+    "h": 0.2869,
+    "d": 0.2422,
+    "a": 0.4709
+   },
+   "lambdaH": 1.297,
+   "lambdaA": 1.545,
+   "madeAt": "2026-12-20T05:08:54.468Z"
+  }
+ },
+ {
+  "id": "401879202",
+  "slug": "eng.1",
+  "comp": "Premier League",
+  "date": "2026-12-21T20:00Z",
+  "homeId": "363",
+  "home": "Chelsea",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+  "awayId": "362",
+  "away": "Aston Villa",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.085,
+   "probs": {
+    "h": 0.4259,
+    "d": 0.2456,
+    "a": 0.3285
+   },
+   "lambdaH": 1.789,
+   "lambdaA": 1.641,
+   "madeAt": "2026-12-20T05:08:52.807Z"
+  }
+ },
+ {
+  "id": "401882765",
+  "slug": "esp.1",
+  "comp": "La Liga",
+  "date": "2026-12-21T20:00Z",
+  "homeId": "93",
+  "home": "Athletic Club",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+  "awayId": "244",
+  "away": "Real Betis",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0967,
+   "probs": {
+    "h": 0.4805,
+    "d": 0.2453,
+    "a": 0.2742
+   },
+   "lambdaH": 1.847,
+   "lambdaA": 1.23,
+   "madeAt": "2026-12-20T05:08:53.531Z"
+  }
+ },
+ {
+  "id": "401885360",
+  "slug": "por.1",
+  "comp": "Primeira Liga",
+  "date": "2026-12-21T18:45Z",
+  "homeId": "3822",
+  "home": "Rio Ave",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3822.png",
+  "awayId": "1929",
+  "away": "Benfica",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
+  "ai": {
+   "h": 1,
+   "a": 2,
+   "p": 0.0971,
+   "probs": {
+    "h": 0.2158,
+    "d": 0.2068,
+    "a": 0.5774
+   },
+   "lambdaH": 1.239,
+   "lambdaA": 1.956,
+   "madeAt": "2026-12-20T05:08:54.466Z"
+  }
+ },
+ {
+  "id": "401888220",
+  "slug": "tur.1",
+  "comp": "Super Lig",
+  "date": "2026-12-21T17:00Z",
+  "homeId": "997",
+  "home": "Trabzonspor",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
+  "awayId": "995",
+  "away": "Kocaelispor",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
+  "ai": {
+   "h": 1,
+   "a": 0,
+   "p": 0.1152,
+   "probs": {
+    "h": 0.5357,
+    "d": 0.2315,
+    "a": 0.2328
+   },
+   "lambdaH": 1.586,
+   "lambdaA": 1.036,
+   "madeAt": "2026-12-20T05:08:55.363Z"
+  }
+ },
+ {
   "id": "401885359",
   "slug": "por.1",
   "comp": "Primeira Liga",
@@ -997,6 +1122,11 @@
    "lambdaH": 1.586,
    "lambdaA": 0.915,
    "madeAt": "2026-12-18T05:29:07.898Z"
+  },
+  "result": {
+   "h": 1,
+   "a": 1,
+   "at": "2026-12-20T05:08:51.580Z"
   }
  },
  {
@@ -1022,6 +1152,11 @@
    "lambdaH": 2.571,
    "lambdaA": 1.424,
    "madeAt": "2026-12-18T05:29:06.044Z"
+  },
+  "result": {
+   "h": 3,
+   "a": 0,
+   "at": "2026-12-20T05:08:51.709Z"
   }
  },
  {
@@ -1047,6 +1182,11 @@
    "lambdaH": 1.586,
    "lambdaA": 2.029,
    "madeAt": "2026-12-18T05:29:07.325Z"
+  },
+  "result": {
+   "h": 0,
+   "a": 0,
+   "at": "2026-12-20T05:08:51.809Z"
   }
  },
  {
@@ -1072,6 +1212,11 @@
    "lambdaH": 1.457,
    "lambdaA": 1.792,
    "madeAt": "2026-12-18T05:29:10.021Z"
+  },
+  "result": {
+   "h": 0,
+   "a": 6,
+   "at": "2026-12-20T05:08:51.925Z"
   }
  },
  {
@@ -1097,6 +1242,11 @@
    "lambdaH": 1.963,
    "lambdaA": 1.52,
    "madeAt": "2026-12-18T05:29:06.499Z"
+  },
+  "result": {
+   "h": 0,
+   "a": 3,
+   "at": "2026-12-20T05:08:52.024Z"
   }
  },
  {
