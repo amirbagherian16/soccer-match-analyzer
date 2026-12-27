@@ -1,5 +1,80 @@
 [
  {
+  "id": "401885352",
+  "slug": "por.1",
+  "comp": "Primeira Liga",
+  "date": "2026-12-28T20:45Z",
+  "homeId": "437",
+  "home": "FC Porto",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
+  "awayId": "3472",
+  "away": "C.D. Nacional",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3472.png",
+  "ai": {
+   "h": 1,
+   "a": 0,
+   "p": 0.1067,
+   "probs": {
+    "h": 0.685,
+    "d": 0.1746,
+    "a": 0.1404
+   },
+   "lambdaH": 1.934,
+   "lambdaA": 0.964,
+   "madeAt": "2026-12-27T05:51:58.793Z"
+  }
+ },
+ {
+  "id": "401885355",
+  "slug": "por.1",
+  "comp": "Primeira Liga",
+  "date": "2026-12-28T18:45Z",
+  "homeId": "3699",
+  "home": "Gil Vicente",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3699.png",
+  "awayId": "15784",
+  "away": "Arouca",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/15784.png",
+  "ai": {
+   "h": 1,
+   "a": 0,
+   "p": 0.1182,
+   "probs": {
+    "h": 0.4452,
+    "d": 0.2632,
+    "a": 0.2915
+   },
+   "lambdaH": 1.355,
+   "lambdaA": 1.085,
+   "madeAt": "2026-12-27T05:51:58.792Z"
+  }
+ },
+ {
+  "id": "401885354",
+  "slug": "por.1",
+  "comp": "Primeira Liga",
+  "date": "2026-12-28T18:00Z",
+  "homeId": "552",
+  "home": "Maritimo",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png",
+  "awayId": "2994",
+  "away": "Braga",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
+  "ai": {
+   "h": 1,
+   "a": 2,
+   "p": 0.092,
+   "probs": {
+    "h": 0.2973,
+    "d": 0.251,
+    "a": 0.4517
+   },
+   "lambdaH": 1.297,
+   "lambdaA": 1.617,
+   "madeAt": "2026-12-27T05:51:58.791Z"
+  }
+ },
+ {
   "id": "401878735",
   "slug": "eng.1",
   "comp": "Premier League",
@@ -122,6 +197,11 @@
    "lambdaH": 1.586,
    "lambdaA": 1.496,
    "madeAt": "2026-12-25T06:10:07.471Z"
+  },
+  "result": {
+   "h": 1,
+   "a": 2,
+   "at": "2026-12-27T05:51:58.229Z"
   }
  },
  {
