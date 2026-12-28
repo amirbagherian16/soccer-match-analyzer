@@ -1,5 +1,130 @@
 [
  {
+  "id": "401885350",
+  "slug": "por.1",
+  "comp": "Primeira Liga",
+  "date": "2026-12-29T20:45Z",
+  "homeId": "1929",
+  "home": "Benfica",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
+  "awayId": "2250",
+  "away": "Sporting CP",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0898,
+   "probs": {
+    "h": 0.5322,
+    "d": 0.214,
+    "a": 0.2537
+   },
+   "lambdaH": 2.078,
+   "lambdaA": 1.52,
+   "madeAt": "2026-12-28T06:44:45.720Z"
+  }
+ },
+ {
+  "id": "401879192",
+  "slug": "eng.1",
+  "comp": "Premier League",
+  "date": "2026-12-29T20:15Z",
+  "homeId": "368",
+  "home": "Everton",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+  "awayId": "382",
+  "away": "Manchester City",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+  "ai": {
+   "h": 1,
+   "a": 2,
+   "p": 0.0823,
+   "probs": {
+    "h": 0.3343,
+    "d": 0.2454,
+    "a": 0.4203
+   },
+   "lambdaH": 1.557,
+   "lambdaA": 1.496,
+   "madeAt": "2026-12-28T06:44:44.792Z"
+  }
+ },
+ {
+  "id": "401879190",
+  "slug": "eng.1",
+  "comp": "Premier League",
+  "date": "2026-12-29T19:30Z",
+  "homeId": "306",
+  "home": "Hull City",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+  "awayId": "357",
+  "away": "Leeds United",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+  "ai": {
+   "h": 1,
+   "a": 0,
+   "p": 0.1006,
+   "probs": {
+    "h": 0.4414,
+    "d": 0.256,
+    "a": 0.3026
+   },
+   "lambdaH": 1.413,
+   "lambdaA": 1.23,
+   "madeAt": "2026-12-28T06:44:44.788Z"
+  }
+ },
+ {
+  "id": "401879186",
+  "slug": "eng.1",
+  "comp": "Premier League",
+  "date": "2026-12-29T19:30Z",
+  "homeId": "367",
+  "home": "Tottenham Hotspur",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+  "awayId": "331",
+  "away": "Brighton & Hove Albion",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+  "ai": {
+   "h": 0,
+   "a": 1,
+   "p": 0.1113,
+   "probs": {
+    "h": 0.3463,
+    "d": 0.2837,
+    "a": 0.3699
+   },
+   "lambdaH": 1.181,
+   "lambdaA": 1.181,
+   "madeAt": "2026-12-28T06:44:44.790Z"
+  }
+ },
+ {
+  "id": "401885357",
+  "slug": "por.1",
+  "comp": "Primeira Liga",
+  "date": "2026-12-29T18:45Z",
+  "homeId": "21581",
+  "home": "Casa Pia",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png",
+  "awayId": "12698",
+  "away": "FC Famalicao",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png",
+  "ai": {
+   "h": 1,
+   "a": 0,
+   "p": 0.1022,
+   "probs": {
+    "h": 0.3738,
+    "d": 0.282,
+    "a": 0.3442
+   },
+   "lambdaH": 1.355,
+   "lambdaA": 1.23,
+   "madeAt": "2026-12-28T06:44:45.719Z"
+  }
+ },
+ {
   "id": "401885352",
   "slug": "por.1",
   "comp": "Primeira Liga",
