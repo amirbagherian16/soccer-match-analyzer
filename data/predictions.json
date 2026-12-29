@@ -1,5 +1,205 @@
 [
  {
+  "id": "401879194",
+  "slug": "eng.1",
+  "comp": "Premier League",
+  "date": "2026-12-30T20:15Z",
+  "homeId": "362",
+  "home": "Aston Villa",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+  "awayId": "364",
+  "away": "Liverpool",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0896,
+   "probs": {
+    "h": 0.4567,
+    "d": 0.2431,
+    "a": 0.3002
+   },
+   "lambdaH": 1.615,
+   "lambdaA": 1.399,
+   "madeAt": "2026-12-29T07:14:52.317Z"
+  }
+ },
+ {
+  "id": "401879189",
+  "slug": "eng.1",
+  "comp": "Premier League",
+  "date": "2026-12-30T20:15Z",
+  "homeId": "373",
+  "home": "Ipswich Town",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+  "awayId": "363",
+  "away": "Chelsea",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+  "ai": {
+   "h": 1,
+   "a": 2,
+   "p": 0.0882,
+   "probs": {
+    "h": 0.3265,
+    "d": 0.2547,
+    "a": 0.4189
+   },
+   "lambdaH": 1.471,
+   "lambdaA": 1.641,
+   "madeAt": "2026-12-29T07:14:52.318Z"
+  }
+ },
+ {
+  "id": "401885356",
+  "slug": "por.1",
+  "comp": "Primeira Liga",
+  "date": "2026-12-30T20:15Z",
+  "homeId": "12216",
+  "home": "Estoril",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png",
+  "awayId": "21613",
+  "away": "Alverca",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png",
+  "ai": {
+   "h": 0,
+   "a": 1,
+   "p": 0.0978,
+   "probs": {
+    "h": 0.3222,
+    "d": 0.2697,
+    "a": 0.4081
+   },
+   "lambdaH": 1.239,
+   "lambdaA": 1.472,
+   "madeAt": "2026-12-29T07:14:53.566Z"
+  }
+ },
+ {
+  "id": "401878730",
+  "slug": "eng.1",
+  "comp": "Premier League",
+  "date": "2026-12-30T19:30Z",
+  "homeId": "388",
+  "home": "Coventry City",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+  "awayId": "337",
+  "away": "Brentford",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+  "ai": {
+   "h": 1,
+   "a": 2,
+   "p": 0.0929,
+   "probs": {
+    "h": 0.2851,
+    "d": 0.2404,
+    "a": 0.4745
+   },
+   "lambdaH": 1.355,
+   "lambdaA": 1.738,
+   "madeAt": "2026-12-29T07:14:52.306Z"
+  }
+ },
+ {
+  "id": "401879193",
+  "slug": "eng.1",
+  "comp": "Premier League",
+  "date": "2026-12-30T19:30Z",
+  "homeId": "384",
+  "home": "Crystal Palace",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+  "awayId": "349",
+  "away": "AFC Bournemouth",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+  "ai": {
+   "h": 1,
+   "a": 2,
+   "p": 0.0847,
+   "probs": {
+    "h": 0.3509,
+    "d": 0.2655,
+    "a": 0.3835
+   },
+   "lambdaH": 1.471,
+   "lambdaA": 1.496,
+   "madeAt": "2026-12-29T07:14:52.309Z"
+  }
+ },
+ {
+  "id": "401879191",
+  "slug": "eng.1",
+  "comp": "Premier League",
+  "date": "2026-12-30T19:30Z",
+  "homeId": "370",
+  "home": "Fulham",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+  "awayId": "359",
+  "away": "Arsenal",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+  "ai": {
+   "h": 0,
+   "a": 1,
+   "p": 0.0958,
+   "probs": {
+    "h": 0.2842,
+    "d": 0.2407,
+    "a": 0.4751
+   },
+   "lambdaH": 1.268,
+   "lambdaA": 1.448,
+   "madeAt": "2026-12-29T07:14:52.310Z"
+  }
+ },
+ {
+  "id": "401879188",
+  "slug": "eng.1",
+  "comp": "Premier League",
+  "date": "2026-12-30T19:30Z",
+  "homeId": "360",
+  "home": "Manchester United",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+  "awayId": "366",
+  "away": "Sunderland",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0854,
+   "probs": {
+    "h": 0.4077,
+    "d": 0.2574,
+    "a": 0.3349
+   },
+   "lambdaH": 1.499,
+   "lambdaA": 1.448,
+   "madeAt": "2026-12-29T07:14:52.311Z"
+  }
+ },
+ {
+  "id": "401879187",
+  "slug": "eng.1",
+  "comp": "Premier League",
+  "date": "2026-12-30T19:30Z",
+  "homeId": "361",
+  "home": "Newcastle United",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+  "awayId": "393",
+  "away": "Nottingham Forest",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+  "ai": {
+   "h": 1,
+   "a": 0,
+   "p": 0.1052,
+   "probs": {
+    "h": 0.5105,
+    "d": 0.234,
+    "a": 0.2554
+   },
+   "lambdaH": 1.499,
+   "lambdaA": 1.157,
+   "madeAt": "2026-12-29T07:14:52.315Z"
+  }
+ },
+ {
   "id": "401885350",
   "slug": "por.1",
   "comp": "Primeira Liga",
@@ -147,6 +347,11 @@
    "lambdaH": 1.934,
    "lambdaA": 0.964,
    "madeAt": "2026-12-27T05:51:58.793Z"
+  },
+  "result": {
+   "h": 3,
+   "a": 1,
+   "at": "2026-12-29T07:14:51.160Z"
   }
  },
  {
