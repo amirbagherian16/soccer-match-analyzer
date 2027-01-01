@@ -1,5 +1,580 @@
 [
  {
+  "id": "401885340",
+  "slug": "por.1",
+  "comp": "Primeira Liga",
+  "date": "2027-01-02T20:30Z",
+  "homeId": "2250",
+  "home": "Sporting CP",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
+  "awayId": "12215",
+  "away": "Santa Clara",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0944,
+   "probs": {
+    "h": 0.5096,
+    "d": 0.2321,
+    "a": 0.2582
+   },
+   "lambdaH": 1.673,
+   "lambdaA": 1.23,
+   "madeAt": "2027-01-01T07:00:38.742Z"
+  }
+ },
+ {
+  "id": "401882754",
+  "slug": "esp.1",
+  "comp": "La Liga",
+  "date": "2027-01-02T20:00Z",
+  "homeId": "88",
+  "home": "Espanyol",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+  "awayId": "83",
+  "away": "Barcelona",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+  "ai": {
+   "h": 1,
+   "a": 2,
+   "p": 0.0958,
+   "probs": {
+    "h": 0.2314,
+    "d": 0.2125,
+    "a": 0.5561
+   },
+   "lambdaH": 1.297,
+   "lambdaA": 1.908,
+   "madeAt": "2027-01-01T07:00:38.036Z"
+  }
+ },
+ {
+  "id": "401876363",
+  "slug": "fra.1",
+  "comp": "Ligue 1",
+  "date": "2027-01-02T20:00Z",
+  "homeId": "174",
+  "home": "AS Monaco",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+  "awayId": "2502",
+  "away": "Nice",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0956,
+   "probs": {
+    "h": 0.5031,
+    "d": 0.2334,
+    "a": 0.2635
+   },
+   "lambdaH": 1.905,
+   "lambdaA": 1.303,
+   "madeAt": "2027-01-01T07:00:38.484Z"
+  }
+ },
+ {
+  "id": "401876364",
+  "slug": "fra.1",
+  "comp": "Ligue 1",
+  "date": "2027-01-02T20:00Z",
+  "homeId": "273",
+  "home": "Lorient",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+  "awayId": "172",
+  "away": "AJ Auxerre",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+  "ai": {
+   "h": 1,
+   "a": 0,
+   "p": 0.1213,
+   "probs": {
+    "h": 0.5848,
+    "d": 0.2166,
+    "a": 0.1986
+   },
+   "lambdaH": 1.702,
+   "lambdaA": 0.939,
+   "madeAt": "2027-01-01T07:00:38.484Z"
+  }
+ },
+ {
+  "id": "401876361",
+  "slug": "fra.1",
+  "comp": "Ligue 1",
+  "date": "2027-01-02T20:00Z",
+  "homeId": "179",
+  "home": "Toulouse",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+  "awayId": "7868",
+  "away": "Angers",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0984,
+   "probs": {
+    "h": 0.585,
+    "d": 0.2079,
+    "a": 0.2071
+   },
+   "lambdaH": 1.876,
+   "lambdaA": 1.133,
+   "madeAt": "2027-01-01T07:00:38.484Z"
+  }
+ },
+ {
+  "id": "401876360",
+  "slug": "fra.1",
+  "comp": "Ligue 1",
+  "date": "2027-01-02T20:00Z",
+  "homeId": "170",
+  "home": "Troyes",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
+  "awayId": "169",
+  "away": "Stade Rennais",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
+  "ai": {
+   "h": 1,
+   "a": 2,
+   "p": 0.0824,
+   "probs": {
+    "h": 0.3569,
+    "d": 0.2571,
+    "a": 0.386
+   },
+   "lambdaH": 1.702,
+   "lambdaA": 1.738,
+   "madeAt": "2027-01-01T07:00:38.485Z"
+  }
+ },
+ {
+  "id": "401874986",
+  "slug": "ita.1",
+  "comp": "Serie A",
+  "date": "2027-01-02T19:45Z",
+  "homeId": "4007",
+  "home": "Monza",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+  "awayId": "103",
+  "away": "AC Milan",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+  "ai": {
+   "h": 1,
+   "a": 2,
+   "p": 0.086,
+   "probs": {
+    "h": 0.3324,
+    "d": 0.2522,
+    "a": 0.4154
+   },
+   "lambdaH": 1.528,
+   "lambdaA": 1.617,
+   "madeAt": "2027-01-01T07:00:38.251Z"
+  }
+ },
+ {
+  "id": "401878729",
+  "slug": "eng.1",
+  "comp": "Premier League",
+  "date": "2027-01-02T17:30Z",
+  "homeId": "349",
+  "home": "AFC Bournemouth",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+  "awayId": "362",
+  "away": "Aston Villa",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0922,
+   "probs": {
+    "h": 0.445,
+    "d": 0.2511,
+    "a": 0.304
+   },
+   "lambdaH": 1.731,
+   "lambdaA": 1.375,
+   "madeAt": "2027-01-01T07:00:37.810Z"
+  }
+ },
+ {
+  "id": "401882748",
+  "slug": "esp.1",
+  "comp": "La Liga",
+  "date": "2027-01-02T17:30Z",
+  "homeId": "89",
+  "home": "Real Sociedad",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+  "awayId": "97",
+  "away": "Osasuna",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0912,
+   "probs": {
+    "h": 0.4911,
+    "d": 0.2303,
+    "a": 0.2786
+   },
+   "lambdaH": 1.905,
+   "lambdaA": 1.472,
+   "madeAt": "2027-01-01T07:00:38.034Z"
+  }
+ },
+ {
+  "id": "401875076",
+  "slug": "ita.1",
+  "comp": "Serie A",
+  "date": "2027-01-02T17:00Z",
+  "homeId": "104",
+  "home": "AS Roma",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+  "awayId": "4057",
+  "away": "Frosinone",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0831,
+   "probs": {
+    "h": 0.5444,
+    "d": 0.2066,
+    "a": 0.249
+   },
+   "lambdaH": 2.339,
+   "lambdaA": 1.666,
+   "madeAt": "2027-01-01T07:00:38.250Z"
+  }
+ },
+ {
+  "id": "401876367",
+  "slug": "fra.1",
+  "comp": "Ligue 1",
+  "date": "2027-01-02T16:00Z",
+  "homeId": "6997",
+  "home": "Brest",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
+  "awayId": "176",
+  "away": "Marseille",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+  "ai": {
+   "h": 1,
+   "a": 0,
+   "p": 0.0856,
+   "probs": {
+    "h": 0.3778,
+    "d": 0.2696,
+    "a": 0.3525
+   },
+   "lambdaH": 1.384,
+   "lambdaA": 1.399,
+   "madeAt": "2027-01-01T07:00:38.483Z"
+  }
+ },
+ {
+  "id": "401882753",
+  "slug": "esp.1",
+  "comp": "La Liga",
+  "date": "2027-01-02T15:15Z",
+  "homeId": "1538",
+  "home": "Levante",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+  "awayId": "94",
+  "away": "Valencia",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0769,
+   "probs": {
+    "h": 0.37,
+    "d": 0.2612,
+    "a": 0.3688
+   },
+   "lambdaH": 1.326,
+   "lambdaA": 1.545,
+   "madeAt": "2027-01-01T07:00:38.032Z"
+  }
+ },
+ {
+  "id": "401879185",
+  "slug": "eng.1",
+  "comp": "Premier League",
+  "date": "2027-01-02T15:00Z",
+  "homeId": "359",
+  "home": "Arsenal",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+  "awayId": "373",
+  "away": "Ipswich Town",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0996,
+   "probs": {
+    "h": 0.6943,
+    "d": 0.1688,
+    "a": 0.1369
+   },
+   "lambdaH": 2.021,
+   "lambdaA": 1.012,
+   "madeAt": "2027-01-01T07:00:37.802Z"
+  }
+ },
+ {
+  "id": "401879184",
+  "slug": "eng.1",
+  "comp": "Premier League",
+  "date": "2027-01-02T15:00Z",
+  "homeId": "337",
+  "home": "Brentford",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+  "awayId": "384",
+  "away": "Crystal Palace",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0975,
+   "probs": {
+    "h": 0.6168,
+    "d": 0.193,
+    "a": 0.1902
+   },
+   "lambdaH": 1.847,
+   "lambdaA": 1.181,
+   "madeAt": "2027-01-01T07:00:37.806Z"
+  }
+ },
+ {
+  "id": "401879181",
+  "slug": "eng.1",
+  "comp": "Premier League",
+  "date": "2027-01-02T15:00Z",
+  "homeId": "364",
+  "home": "Liverpool",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+  "awayId": "388",
+  "away": "Coventry City",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0975,
+   "probs": {
+    "h": 0.6592,
+    "d": 0.176,
+    "a": 0.1648
+   },
+   "lambdaH": 2.107,
+   "lambdaA": 1.206,
+   "madeAt": "2027-01-01T07:00:37.807Z"
+  }
+ },
+ {
+  "id": "401879179",
+  "slug": "eng.1",
+  "comp": "Premier League",
+  "date": "2027-01-02T15:00Z",
+  "homeId": "393",
+  "home": "Nottingham Forest",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+  "awayId": "370",
+  "away": "Fulham",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+  "ai": {
+   "h": 1,
+   "a": 0,
+   "p": 0.1142,
+   "probs": {
+    "h": 0.5021,
+    "d": 0.2415,
+    "a": 0.2564
+   },
+   "lambdaH": 1.471,
+   "lambdaA": 1.085,
+   "madeAt": "2027-01-01T07:00:37.808Z"
+  }
+ },
+ {
+  "id": "401879178",
+  "slug": "eng.1",
+  "comp": "Premier League",
+  "date": "2027-01-02T15:00Z",
+  "homeId": "366",
+  "home": "Sunderland",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+  "awayId": "306",
+  "away": "Hull City",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+  "ai": {
+   "h": 1,
+   "a": 0,
+   "p": 0.0973,
+   "probs": {
+    "h": 0.364,
+    "d": 0.2779,
+    "a": 0.358
+   },
+   "lambdaH": 1.355,
+   "lambdaA": 1.278,
+   "madeAt": "2027-01-01T07:00:37.809Z"
+  }
+ },
+ {
+  "id": "401931515",
+  "slug": "fifa.friendly",
+  "comp": "International Friendly",
+  "date": "2027-01-02T15:00Z",
+  "homeId": "655",
+  "home": "Saudi Arabia",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/countries/500/ksa.png",
+  "awayId": "2917",
+  "away": "Jordan",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/countries/500/jor.png",
+  "ai": {
+   "h": 0,
+   "a": 1,
+   "p": 0.1136,
+   "probs": {
+    "h": 0.3539,
+    "d": 0.2805,
+    "a": 0.3656
+   },
+   "lambdaH": 1.16,
+   "lambdaA": 1.184,
+   "madeAt": "2027-01-01T07:00:39.183Z"
+  }
+ },
+ {
+  "id": "401875014",
+  "slug": "ita.1",
+  "comp": "Serie A",
+  "date": "2027-01-02T14:00Z",
+  "homeId": "109",
+  "home": "Fiorentina",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+  "awayId": "112",
+  "away": "Lazio",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+  "ai": {
+   "h": 1,
+   "a": 2,
+   "p": 0.091,
+   "probs": {
+    "h": 0.2401,
+    "d": 0.2036,
+    "a": 0.5563
+   },
+   "lambdaH": 1.471,
+   "lambdaA": 1.859,
+   "madeAt": "2027-01-01T07:00:38.249Z"
+  }
+ },
+ {
+  "id": "401875042",
+  "slug": "ita.1",
+  "comp": "Serie A",
+  "date": "2027-01-02T14:00Z",
+  "homeId": "239",
+  "home": "Torino",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+  "awayId": "17530",
+  "away": "Venezia",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+  "ai": {
+   "h": 1,
+   "a": 0,
+   "p": 0.1074,
+   "probs": {
+    "h": 0.5529,
+    "d": 0.2223,
+    "a": 0.2249
+   },
+   "lambdaH": 1.644,
+   "lambdaA": 1.085,
+   "madeAt": "2027-01-01T07:00:38.249Z"
+  }
+ },
+ {
+  "id": "401882750",
+  "slug": "esp.1",
+  "comp": "La Liga",
+  "date": "2027-01-02T13:00Z",
+  "homeId": "101",
+  "home": "Rayo Vallecano",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+  "awayId": "1068",
+  "away": "Atlético Madrid",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+  "ai": {
+   "h": 1,
+   "a": 2,
+   "p": 0.0894,
+   "probs": {
+    "h": 0.294,
+    "d": 0.2366,
+    "a": 0.4694
+   },
+   "lambdaH": 1.442,
+   "lambdaA": 1.666,
+   "madeAt": "2027-01-01T07:00:38.030Z"
+  }
+ },
+ {
+  "id": "401878728",
+  "slug": "eng.1",
+  "comp": "Premier League",
+  "date": "2027-01-02T12:30Z",
+  "homeId": "331",
+  "home": "Brighton & Hove Albion",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+  "awayId": "360",
+  "away": "Manchester United",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+  "ai": {
+   "h": 2,
+   "a": 1,
+   "p": 0.0995,
+   "probs": {
+    "h": 0.6399,
+    "d": 0.1898,
+    "a": 0.1703
+   },
+   "lambdaH": 1.992,
+   "lambdaA": 1.036,
+   "madeAt": "2027-01-01T07:00:37.799Z"
+  }
+ },
+ {
+  "id": "401875057",
+  "slug": "ita.1",
+  "comp": "Serie A",
+  "date": "2027-01-02T11:30Z",
+  "homeId": "2925",
+  "home": "Cagliari",
+  "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+  "awayId": "3263",
+  "away": "Genoa",
+  "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+  "ai": {
+   "h": 1,
+   "a": 0,
+   "p": 0.1101,
+   "probs": {
+    "h": 0.421,
+    "d": 0.2644,
+    "a": 0.3146
+   },
+   "lambdaH": 1.239,
+   "lambdaA": 1.181,
+   "madeAt": "2027-01-01T07:00:38.248Z"
+  }
+ },
+ {
   "id": "401879182",
   "slug": "eng.1",
   "comp": "Premier League",
